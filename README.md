@@ -47,6 +47,7 @@ The corresponding PCA workflow is available in:
 Riverbed-Clogging-Reference-Values
 
 Repository structure
+```text
 Multiparameter-Clogging-Index/
 │
 ├── data/
@@ -60,6 +61,8 @@ Multiparameter-Clogging-Index/
 ├── .gitignore
 ├── LICENSE
 └── README.md
+```
+
 Related repository
 
 Additional reproducible Python workflows used in the underlying riverbed clogging assessment, including Spearman rank correlation and PCA, are available in:
